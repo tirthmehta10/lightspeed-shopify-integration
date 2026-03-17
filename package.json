@@ -1,0 +1,50 @@
+{
+  "name": "lightspeed-shopify-integration",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "fulfill:wps":        "node src/services/wps/fulfillOrder.js",
+    "fulfill:pu":         "node src/services/pu/fulfillOrder.js",
+
+    "catalog:brp":        "node src/jobs/catalog/syncBrpCsvToShopify.js",
+    "catalog:pu":         "node src/jobs/catalog/syncPuXmlToShopify.js",
+    "catalog:wps":        "node src/jobs/catalog/syncWpsSkusToShopify.js",
+    "catalog:drafts":     "node src/jobs/catalog/syncDraftsToShopify.js",
+
+    "inventory:sync":     "node src/jobs/inventory/syncPricesAndInventory.js",
+    "inventory:cache":    "node src/jobs/inventory/syncInventoryWithCache.js",
+    "inventory:drafts":   "node src/jobs/inventory/syncDraftsWithCache.js",
+    "inventory:check":    "node src/jobs/inventory/checkInventorySync.js",
+
+    "maintenance:dedupe": "node src/jobs/maintenance/deduplicateDraftSkus.js",
+    "maintenance:po":     "node src/jobs/maintenance/checkActivePOSkus.js",
+    "maintenance:titles": "node src/jobs/maintenance/uppercaseActiveTitles.js",
+    "maintenance:merge":  "node src/jobs/maintenance/mergeFlyRacingSizes.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@redis/client": "^1.6.0",
+    "@shopify/shopify-api": "^11.8.1",
+    "adm-zip": "^0.5.16",
+    "axios": "^1.13.6",
+    "csv-parse": "^6.1.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.6.1",
+    "fast-xml-parser": "^5.2.5",
+    "form-data": "^4.0.4",
+    "fs-extra": "^11.3.4",
+    "graphql-request": "^7.2.0",
+    "ioredis": "^5.6.0",
+    "minimist": "^1.2.8",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "redis": "^4.7.0",
+    "sharp": "^0.34.5",
+    "shopify-api-node": "^3.14.2",
+    "winston": "^3.17.0"
+  }
+}

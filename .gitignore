@@ -1,0 +1,34 @@
+node_modules
+shopify-images
+
+# Environment variables - NEVER commit these
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Output files
+output/
+output.txt
+duplicate_draft_skus.json
+
+# Debug artifacts
+debug/*.json
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.svg
+*.bmp
+*.tiff
+*.zip
+
+# Supplier data - contains dealer/product data
+data/brp/*.csv
+data/pu_parts.xml

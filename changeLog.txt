@@ -1,0 +1,69 @@
+Date: 04/29/2025
+Time: 2:45PM
+Description: shopifyDraftSkuChecker.js removes redundant DRAFT products while retaining ACTIVE and ARCHIVED products, logging the results to a JSON file when executed.
+
+Date: 04/28/2025
+Time: 8:30AM
+Description: Updated fetchShopifyDataCache to set the TTL from 6 hours (21600 seconds) to 24 hours (86400 seconds).
+
+Date: 04/25/2025
+Time: 10:00AM
+Description: Added testSyncShopifyDraftCache.js script to create draft products in Shopify for SKUs that exist in LightSpeed but are missing in Shopify.
+To run: node testSyncShopifyDraftCache.js
+
+Date: 04/23/2025
+Time: 12:30PM
+Description: Updated `fetchShopifyDataCache.js` to delete old logs and generate only today's cache log in `logs/cache`.
+
+Date: 04/23/2025
+Time: 11:45AM
+Description: Implemented `fetchShopifyDataCache.js` to fetch and cache all Shopify product data in Redis, and created `testShopifyCache.js` to verify correct data insertion. Developed `testLightSpeedToRedisSync.js` 
+to compare LightSpeed and cached Shopify data, update Redis accordingly, and push inventory and price changes to Shopify in a single run command (`node testLightSpeedToRedisSync.js`).
+
+Date: 04/16/2025
+Time: 10:15AM
+Description: Changed Shopify variant fetch limit from 10 to 40 in `fetchShopifyData.js` to ensure complete retrieval of all product variants during sync. 
+
+Date: 03/26/2025
+Time: 2:15PM
+Description: Updated .env file with new password and the API with filters in fetchLightSpeed.js to retrieve LightSpeed products using pagination logic.
+
+Date: 03/20/2025
+Time: 8:00AM
+Description: Updated pricing logic in testSync and syncToShopifyDraft to use specialprice3 if >0; otherwise, use CurrentActivePrice.
+
+Date: 03/17/2025
+Time: 12:00PM
+Description: Modify the the fetchshopifyData to get the "tags" for each product. 
+
+Date: 03/10/2025
+Time: 8:30AM
+Description: syncToShopify_v2 includes parallelization for inventory sync, but it's currently unused and fully commented out. Updated syncToShopifyDraft as parallelization wasn't adding the cost for draft products. 
+
+Date: 03/07/2025
+Time: 12:00PM
+Description: Modify the syncToShopifyDraft function to include cost for each product while creating draft products. 
+
+Date: 03/04/2025
+Time: 3:45PM
+Description: Commented the warning logic in testSyncShopifyDraft.js
+
+Date: 03/04/2025
+Time: 12:00PM
+Description: Implemented syncToShopifyDraft.js and testSyncShopifyDraft.js to automate the creation of draft products in Shopify using data imported from LightSpeed.
+
+Date:02/21/2025
+Time: 3:22PM 
+Description: Enhanced inventory sync between Shopify and LightSpeed, adjusting available stock based on committed quantity and ensuring accurate updates.
+
+Date:02/21/2025
+Time: 10:24AM 
+Description: Implemented the retry mechanism handles throttling errors gracefully by waiting for enough points to be restored before retrying the query.
+
+Date:02/20/2025
+Time: 11:51AM 
+Description: The current code updates product inventory in Shopify to 0 if the SKU is not found in LightSpeed. It also retrieves committed, available, and on-hand values for each product from Shopify and ensures inventory and price synchronization between LightSpeed and Shopify.
+
+Date:02/14/2025
+Time: 1:00 PM
+Description: The working code for inventory synchronization between LightSpeed and Shopify was added on February 14, 2025.
