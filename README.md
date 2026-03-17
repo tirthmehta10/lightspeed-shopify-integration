@@ -10,7 +10,7 @@ A professional-grade automation system that synchronizes inventory, pricing, and
 - **Three Supplier Integrations** — WPS (Western Power Sports), PU (Parts Unlimited), and BRP (Ski-Doo, Sea-Doo, Can-Am)
 - **Automated Dropshipping** — automatically forwards Shopify orders to WPS or PU and pushes tracking back
 - **Redis Cache Layer** — high-speed caching to minimize Shopify API calls
-- **AI Product Descriptions** — Claude AI generates SEO-optimized descriptions for BRP catalog products
+- **AI Product Descriptions** — Claude AI generates SEO-optimized & AIO-optimized descriptions for all supplier products (BRP, WPS, and Parts Unlimited)
 - **Catalog Publishing** — publishes products from CSV and XML supplier files to Shopify
 - **Maintenance Utilities** — deduplication, title formatting, inventory checks
 
