@@ -1,4 +1,4 @@
-# Lightspeed × Shopify Integration
+# Lightspeed DMS × Shopify Integration
 
 A professional-grade automation system that synchronizes inventory, pricing, and product data between **Lightspeed DMS** and a **Shopify** ecommerce store — with full dropshipping support for WPS and Parts Unlimited, and AI-powered product descriptions via Claude.
 
@@ -87,8 +87,8 @@ data/                     # Supplier CSV and XML catalog files
 ### Installation
 
 ```bash
-git clone https://github.com/DennisDillon/LightSpeed_To_Shopify.git
-cd LightSpeed_To_Shopify
+git clone https://github.com/tirthmehta10/lightspeed-shopify-integration.git
+cd lightspeed-shopify-integration
 npm install
 ```
 
@@ -129,7 +129,7 @@ Trigger: Daily, repeat every 2 hours
 |---|---|---|
 | WPS (Western Power Sports) | Dropship | `WP` |
 | Parts Unlimited (Lemans) | Dropship | `PU` |
-| BRP (Ski-Doo, Sea-Doo, Can-Am) | Catalog | — |
+| BRP (Ski-Doo, Sea-Doo, Can-Am) | Catalog | 'BRP' |
 
 ---
 
